@@ -47,16 +47,43 @@ const translations = {
     /* Projetos */
     'projects.label':    'Trabalhos',
     'projects.title':    'Projetos\nem destaque.',
-    'projects.p1.name':  'Sistema de Gestão ERP',
-    'projects.p1.desc':  'Plataforma corporativa completa com módulos de estoque, financeiro e RH. API RESTful com autenticação JWT e painel administrativo responsivo.',
-    'projects.p1.status':'Em produção',
-    'projects.p2.name':  'Robô Autônomo',
-    'projects.p2.desc':  'Robô com navegação autônoma utilizando sensores ultrassônicos e servo motores controlados por Arduino, com comunicação Bluetooth para monitoramento remoto.',
-    'projects.p2.status':'Concluído',
-    'projects.p3.name':  'Dashboard IoT',
-    'projects.p3.desc':  'Interface web em tempo real para monitoramento de dispositivos IoT. Integração com API .NET e WebSockets para visualização de dados de sensores.',
-    'projects.p3.status':'Beta',
-    'projects.link.demo':'Ver Demo',
+    'projects.originalSports.name':   'Original Sports (TCC SENAI)',
+    'projects.originalSports.desc':   'Mapeamento e avaliação de quadras esportivas (Futebol, Basquete, Vôlei). Foco em utilidade pública e geolocalização.',
+    'projects.originalSports.btn':    'Ver',
+    'projects.originalSports.status': 'Full Stack',
+
+    'projects.futebolRobos.name':   'Futebol de Robôs',
+    'projects.futebolRobos.desc':   'Projeto de robótica competitiva focado em hardware e estratégia. Controle de motores, sensores e lógica de movimentação em tempo real.',
+    'projects.futebolRobos.btn':    'Ver',
+    'projects.futebolRobos.status': 'Robótica',
+
+    'projects.camaleaoRgb.name':   'Camaleão RGB',
+    'projects.camaleaoRgb.desc':   'Projeto interativo onde um camaleão muda de cor baseado na leitura de um sensor de cor RGB. Sincronizando o físico com o digital.',
+    'projects.camaleaoRgb.btn':    'Ver',
+    'projects.camaleaoRgb.status': 'Robótica',
+
+    'projects.eduCompartilha.name':   'EduCompartilha',
+    'projects.eduCompartilha.desc':   'Plataforma educacional para conectar mentores e alunos dentro do ambiente do SENAI. Gestão de conteúdo e comunicação.',
+    'projects.eduCompartilha.btn':    'Ver',
+    'projects.eduCompartilha.status': 'Full Stack',
+
+    'projects.damacenoOutlet.name':   'DamacenoOutlet',
+    'projects.damacenoOutlet.desc':   'E-commerce de moda de alto padrão desenvolvido em C# e .NET Core, com foco em performance e UI refinada.',
+    'projects.damacenoOutlet.btn':    'Ver',
+    'projects.damacenoOutlet.status': 'Backend',
+
+    'projects.buscaCep.name':   'Busca CEP',
+    'projects.buscaCep.desc':   'Aplicação pioneira em integração de serviços. Usuário insere o CEP e o sistema retorna o endereço completo via consumo de API externa.',
+    'projects.buscaCep.btn':    'Ver',
+    'projects.buscaCep.status': 'Backend',
+
+    'modal.close':      'Fechar modal',
+    'modal.techstack':  'Tech Stack',
+    'modal.docs':       'Documentação',
+    'modal.components': 'Componentes',
+    'modal.backend':    'Backend',
+
+    'meta.description': 'SrJohn — João Eduardo · Desenvolvedor Full-Stack & Engenheiro de Robótica. Especialista em .NET, C#, ASP.NET Core, SQL Server, Arduino e IoT.',
 
     /* Contato */
     'contact.label':    'Contato',
@@ -107,16 +134,43 @@ const translations = {
     /* Projects */
     'projects.label':    'Work',
     'projects.title':    'Featured\nprojects.',
-    'projects.p1.name':  'ERP Management System',
-    'projects.p1.desc':  'Full corporate platform with inventory, financial, and HR modules. RESTful API with JWT authentication and responsive admin panel.',
-    'projects.p1.status':'Live',
-    'projects.p2.name':  'Autonomous Robot',
-    'projects.p2.desc':  'Robot with autonomous navigation using ultrasonic sensors and servo motors controlled by Arduino, with Bluetooth communication for remote monitoring.',
-    'projects.p2.status':'Completed',
-    'projects.p3.name':  'IoT Dashboard',
-    'projects.p3.desc':  'Real-time web interface for IoT device monitoring. Integration with .NET API and WebSockets for sensor data visualization.',
-    'projects.p3.status':'Beta',
-    'projects.link.demo':'Live Demo',
+    'projects.originalSports.name':   'Original Sports (SENAI Capstone)',
+    'projects.originalSports.desc':   'Mapping and rating of sports courts (Football, Basketball, Volleyball). Focus on public utility and geolocation.',
+    'projects.originalSports.btn':    'View',
+    'projects.originalSports.status': 'Full Stack',
+
+    'projects.futebolRobos.name':   'Robot Soccer',
+    'projects.futebolRobos.desc':   'Competitive robotics project focused on hardware and strategy. Motor control, sensors and real-time movement logic.',
+    'projects.futebolRobos.btn':    'View',
+    'projects.futebolRobos.status': 'Robotics',
+
+    'projects.camaleaoRgb.name':   'RGB Chameleon',
+    'projects.camaleaoRgb.desc':   'Interactive project where a chameleon changes color based on an RGB color sensor reading. Syncing the physical with the digital.',
+    'projects.camaleaoRgb.btn':    'View',
+    'projects.camaleaoRgb.status': 'Robotics',
+
+    'projects.eduCompartilha.name':   'EduCompartilha',
+    'projects.eduCompartilha.desc':   'Educational platform to connect mentors and students within the SENAI environment. Content management and communication.',
+    'projects.eduCompartilha.btn':    'View',
+    'projects.eduCompartilha.status': 'Full Stack',
+
+    'projects.damacenoOutlet.name':   'DamacenoOutlet',
+    'projects.damacenoOutlet.desc':   'High-end fashion e-commerce developed in C# and .NET Core, with a focus on performance and refined UI.',
+    'projects.damacenoOutlet.btn':    'View',
+    'projects.damacenoOutlet.status': 'Backend',
+
+    'projects.buscaCep.name':   'Zip Code Search',
+    'projects.buscaCep.desc':   'Pioneering application in service integration. User enters a ZIP code and the system returns the full address via external API consumption.',
+    'projects.buscaCep.btn':    'View',
+    'projects.buscaCep.status': 'Backend',
+
+    'modal.close':      'Close modal',
+    'modal.techstack':  'Tech Stack',
+    'modal.docs':       'Documentation',
+    'modal.components': 'Components',
+    'modal.backend':    'Backend',
+
+    'meta.description': 'SrJohn — João Eduardo · Full-Stack Developer & Robotics Engineer. Specialist in .NET, C#, ASP.NET Core, SQL Server, Arduino and IoT.',
 
     /* Contact */
     'contact.label':    'Contact',
@@ -151,6 +205,20 @@ const i18n = (() => {
         el.innerHTML = dict[key].replace(/\n/g, '<br>');
       }
     });
+
+    // Atualiza atributos aria-label via data-i18n-aria
+    document.querySelectorAll('[data-i18n-aria]').forEach(el => {
+      const key = el.getAttribute('data-i18n-aria');
+      if (dict[key] !== undefined) {
+        el.setAttribute('aria-label', dict[key]);
+      }
+    });
+
+    // Atualiza meta description
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && dict['meta.description']) {
+      metaDesc.setAttribute('content', dict['meta.description']);
+    }
 
     // Atualiza label do botão de idioma (mostra o idioma alternativo)
     const label = document.getElementById('langLabel');
@@ -320,10 +388,18 @@ const projectModal = (() => {
     'original-sports': {
       title: 'Original Sports (TCC SENAI)',
       type: 'Full Stack',
-      description: 'Sistema de mapeamento e avaliação de quadras esportivas desenvolvido como Trabalho de Conclusão de Curso no SENAI. A plataforma permite localizar quadras de Futebol, Basquete e Vôlei em tempo real, com foco em utilidade pública e geolocalização precisa. Usuários podem avaliar estruturas, adicionar fotos e compartilhar feedback com a comunidade.',
+      pt: {
+        title: 'Original Sports (TCC SENAI)',
+        description: 'Sistema de mapeamento e avaliação de quadras esportivas desenvolvido como Trabalho de Conclusão de Curso no SENAI. A plataforma permite localizar quadras de Futebol, Basquete e Vôlei em tempo real, com foco em utilidade pública e geolocalização precisa. Usuários podem avaliar estruturas, adicionar fotos e compartilhar feedback com a comunidade.',
+        details: ['C# 10 com ASP.NET Core MVC', 'SQL Server com Entity Framework Core', 'Identity para autenticação JWT', 'RESTful API com documentação Swagger', 'Integração com Google Maps API', 'Deploy em IIS / Azure']
+      },
+      en: {
+        title: 'Original Sports (SENAI Capstone)',
+        description: 'Sports court mapping and rating system developed as a SENAI Capstone Project. The platform allows users to locate Football, Basketball, and Volleyball courts in real time, focusing on public utility and precise geolocation. Users can rate structures, add photos, and share feedback with the community.',
+        details: ['C# 10 with ASP.NET Core MVC', 'SQL Server with Entity Framework Core', 'Identity for JWT authentication', 'RESTful API with Swagger documentation', 'Google Maps API integration', 'Deploy on IIS / Azure']
+      },
       techStack: ['C#', 'ASP.NET Core', 'SQL Server', 'JavaScript', 'Maps API', 'Bootstrap', 'Entity Framework'],
       category: 'web',
-      backend: ['C# 10 com ASP.NET Core MVC', 'SQL Server com Entity Framework Core', 'Identity para autenticação JWT', 'RESTful API com documentação Swagger', 'Integração com Google Maps API', 'Deploy em IIS / Azure'],
       links: {
         github: 'https://github.com/srjohn/original-sports',
         docs: 'https://github.com/srjohn/original-sports/blob/main/README.md'
@@ -332,10 +408,18 @@ const projectModal = (() => {
     'futebol-robos': {
       title: 'Futebol de Robôs (Peso Leve)',
       type: 'Robótica',
-      description: 'Projeto de robótica competitiva na categoria Peso Leve, focado em hardware customizado e estratégia de jogo. O robô é equipado com controle de motores de alta rotação, sensores ultrassônicos para detecção de obstáculos e bola, e lógica de movimentação em tempo real programada em C++. Desenvolvido para competições regionais de robótica.',
-      techStack: ['Arduino Mega', 'C++', 'Sensores Ultrassônicos', 'Motores DC', 'Ponte H', 'Bluetooth HC-05'],
+      pt: {
+        title: 'Futebol de Robôs (Peso Leve)',
+        description: 'Projeto de robótica competitiva na categoria Peso Leve, focado em hardware customizado e estratégia de jogo. O robô é equipado com controle de motores de alta rotação, sensores ultrassônicos para detecção de obstáculos e bola, e lógica de movimentação em tempo real programada em C++. Desenvolvido para competições regionais de robótica.',
+        details: ['Arduino Mega 2560 (processamento central)', 'Sensores Ultrassônicos HC-SR04 (4 unidades)', 'Motor Shield / Ponte H L298N', 'Motores DC com redução 6V 250RPM', 'Módulo Bluetooth HC-05 (comunicação)', 'Chassi em acrílico 3mm com rodas de silicone']
+      },
+      en: {
+        title: 'Robot Soccer (Lightweight)',
+        description: 'Competitive robotics project in the Lightweight category, focused on custom hardware and game strategy. The robot is equipped with high-speed motor control, ultrasonic sensors for obstacle and ball detection, and real-time movement logic programmed in C++. Developed for regional robotics competitions.',
+        details: ['Arduino Mega 2560 (central processing)', 'HC-SR04 Ultrasonic Sensors (4 units)', 'Motor Shield / L298N H-Bridge', 'DC motors with 6V 250RPM reduction', 'HC-05 Bluetooth module (communication)', '3mm acrylic chassis with silicone wheels']
+      },
+      techStack: ['Arduino Mega', 'C++', 'Ultrasonic Sensors', 'DC Motors', 'H-Bridge', 'Bluetooth HC-05'],
       category: 'robotics',
-      components: ['Arduino Mega 2560 (processamento central)', 'Sensores Ultrassônicos HC-SR04 (4 unidades)', 'Motor Shield / Ponte H L298N', 'Motores DC com redução 6V 250RPM', 'Módulo Bluetooth HC-05 (comunicação)', 'Chassi em acrílico 3mm com rodas de silicone'],
       links: {
         github: 'https://github.com/srjohn/futebol-robos',
         docs: 'https://github.com/srjohn/futebol-robos/blob/main/docs/README.md'
@@ -344,10 +428,18 @@ const projectModal = (() => {
     'camaleao-rgb': {
       title: 'Camaleão RGB',
       type: 'Robótica',
-      description: 'Projeto interativo de Hardware/IoT onde um camaleão robótico muda de cor baseado na leitura de um sensor de cor RGB. Quando o sensor detecta vermelho, os LEDs acendem em vermelho; quando detecta azul, acendem em azul — sincronizando perfeitamente o físico com o digital. Uma demonstração elegante de como sensores e atuadores podem criar experiências imersivas.',
-      techStack: ['Arduino Nano', 'Sensor de Cor TCS3200', 'LEDs RGB WS2812B', 'C++', 'IoT', 'Prototipagem 3D'],
+      pt: {
+        title: 'Camaleão RGB',
+        description: 'Projeto interativo de Hardware/IoT onde um camaleão robótico muda de cor baseado na leitura de um sensor de cor RGB. Quando o sensor detecta vermelho, os LEDs acendem em vermelho; quando detecta azul, acendem em azul — sincronizando perfeitamente o físico com o digital. Uma demonstração elegante de como sensores e atuadores podem criar experiências imersivas.',
+        details: ['Arduino Nano (compatível ATmega328P)', 'Sensor de Cor TCS3200 com filtro IR', 'Fita de LEDs RGB WS2812B (endereçáveis)', 'Resistores de pull-down e capacitores de filtro', 'Protoboard e jumpers de conexão', 'Case impresso em 3D (PLA)']
+      },
+      en: {
+        title: 'RGB Chameleon',
+        description: 'Interactive Hardware/IoT project where a robotic chameleon changes color based on an RGB color sensor reading. When the sensor detects red, the LEDs light up red; when it detects blue, they light up blue — perfectly syncing the physical with the digital. An elegant demonstration of how sensors and actuators can create immersive experiences.',
+        details: ['Arduino Nano (ATmega328P compatible)', 'TCS3200 Color Sensor with IR filter', 'WS2812B RGB LED strip (addressable)', 'Pull-down resistors and filter capacitors', 'Breadboard and connection jumpers', '3D printed case (PLA)']
+      },
+      techStack: ['Arduino Nano', 'TCS3200 Color Sensor', 'WS2812B RGB LEDs', 'C++', 'IoT', '3D Prototyping'],
       category: 'robotics',
-      components: ['Arduino Nano (compatível ATmega328P)', 'Sensor de Cor TCS3200 com filtro IR', 'Fita de LEDs RGB WS2812B (endereçáveis)', 'Resistores de pull-down e capacitores de filtro', 'Protoboard e jumpers de conexão', 'Case impresso em 3D (PLA)'],
       links: {
         github: 'https://github.com/srjohn/camaleao-rgb',
         docs: 'https://github.com/srjohn/camaleao-rgb/blob/main/docs/README.md'
@@ -356,10 +448,18 @@ const projectModal = (() => {
     'edu-compartilha': {
       title: 'EduCompartilha',
       type: 'Full Stack',
-      description: 'Plataforma educacional desenvolvida para conectar mentores e alunos dentro do ambiente do SENAI. O sistema permite criar turmas virtuais, compartilhar materiais didáticos, agendar mentorias e acompanhar o progresso dos estudantes. Interface moderna e responsiva com painel administrativo completo.',
+      pt: {
+        title: 'EduCompartilha',
+        description: 'Plataforma educacional desenvolvida para conectar mentores e alunos dentro do ambiente do SENAI. O sistema permite criar turmas virtuais, compartilhar materiais didáticos, agendar mentorias e acompanhar o progresso dos estudantes. Interface moderna e responsiva com painel administrativo completo.',
+        details: ['C# com ASP.NET Core Razor Pages', 'SQL Server com procedimentos armazenados', 'Identity Framework para roles (Aluno/Mentor/Admin)', 'Sistema de upload de arquivos com validação', 'Cache distribuído com Response Caching', 'Logging estruturado com Serilog']
+      },
+      en: {
+        title: 'EduCompartilha',
+        description: 'Educational platform developed to connect mentors and students within the SENAI environment. The system allows creating virtual classrooms, sharing teaching materials, scheduling mentoring sessions, and tracking student progress. Modern and responsive interface with a complete admin dashboard.',
+        details: ['C# with ASP.NET Core Razor Pages', 'SQL Server with stored procedures', 'Identity Framework for roles (Student/Mentor/Admin)', 'File upload system with validation', 'Distributed cache with Response Caching', 'Structured logging with Serilog']
+      },
       techStack: ['C#', 'ASP.NET Core', 'SQL Server', 'JavaScript', 'HTML5', 'CSS3', 'Bootstrap'],
       category: 'web',
-      backend: ['C# com ASP.NET Core Razor Pages', 'SQL Server com procedimentos armazenados', 'Identity Framework para roles (Aluno/Mentor/Admin)', 'Sistema de upload de arquivos com validação', 'Cache distribuído com Response Caching', 'Logging estruturado com Serilog'],
       links: {
         github: 'https://github.com/srjohn/edu-compartilha',
         docs: 'https://github.com/srjohn/edu-compartilha/blob/main/README.md'
@@ -368,10 +468,18 @@ const projectModal = (() => {
     'damaceno-outlet': {
       title: 'DamacenoOutlet',
       type: 'Backend',
-      description: 'E-commerce de moda de alto padrão desenvolvido em C# e .NET Core, com foco absoluto em performance, escalabilidade e UI refinada. O backend gerencia catálogo de produtos, carrinho de compras, pagamentos integrados, estoque em tempo real e painel administrativo completo para gestão de pedidos.',
+      pt: {
+        title: 'DamacenoOutlet',
+        description: 'E-commerce de moda de alto padrão desenvolvido em C# e .NET Core, com foco absoluto em performance, escalabilidade e UI refinada. O backend gerencia catálogo de produtos, carrinho de compras, pagamentos integrados, estoque em tempo real e painel administrativo completo para gestão de pedidos.',
+        details: ['C# 11 com .NET 7 Web API', 'SQL Server com Dapper (alta performance)', 'Redis para cache de sessão e catálogo', 'Stripe API para processamento de pagamentos', 'JWT + Refresh Token com rotacionamento', 'CI/CD com Azure DevOps e Docker containers']
+      },
+      en: {
+        title: 'DamacenoOutlet',
+        description: 'High-end fashion e-commerce developed in C# and .NET Core, with absolute focus on performance, scalability, and refined UI. The backend manages product catalog, shopping cart, integrated payments, real-time inventory, and a complete admin panel for order management.',
+        details: ['C# 11 with .NET 7 Web API', 'SQL Server with Dapper (high performance)', 'Redis for session and catalog caching', 'Stripe API for payment processing', 'JWT + Refresh Token with rotation', 'CI/CD with Azure DevOps and Docker containers']
+      },
       techStack: ['C#', '.NET Core', 'SQL Server', 'Redis', 'Docker', 'Azure DevOps'],
       category: 'web',
-      backend: ['C# 11 com .NET 7 Web API', 'SQL Server com Dapper (alta performance)', 'Redis para cache de sessão e catálogo', 'Stripe API para processamento de pagamentos', 'JWT + Refresh Token com rotacionamento', 'CI/CD com Azure DevOps e Docker containers'],
       links: {
         github: 'https://github.com/srjohn/damaceno-outlet',
         docs: 'https://github.com/srjohn/damaceno-outlet/blob/main/README.md'
@@ -380,10 +488,18 @@ const projectModal = (() => {
     'busca-cep': {
       title: 'Busca CEP (Primeiro Projeto API)',
       type: 'Backend',
-      description: 'Aplicação pioneira em integração de serviços e consumo de APIs externas. O usuário insere um CEP e o sistema consulta a API ViaCEP, retornando o endereço completo formatado (logradouro, bairro, cidade, estado). Projeto que marcou o início da jornada com APIs REST e tratamento assíncrono de dados.',
+      pt: {
+        title: 'Busca CEP (Primeiro Projeto API)',
+        description: 'Aplicação pioneira em integração de serviços e consumo de APIs externas. O usuário insere um CEP e o sistema consulta a API ViaCEP, retornando o endereço completo formatado (logradouro, bairro, cidade, estado). Projeto que marcou o início da jornada com APIs REST e tratamento assíncrono de dados.',
+        details: ['JavaScript vanilla com Fetch API assíncrono', 'Consumo da API ViaCEP (REST pública)', 'Tratamento de erros HTTP (404, 500, timeout)', 'Parsing e validação de JSON', 'Regex para validação de formato de CEP', 'LocalStorage para histórico de consultas']
+      },
+      en: {
+        title: 'Zip Code Search (First API Project)',
+        description: 'Pioneering application in service integration and external API consumption. The user enters a ZIP code and the system queries the ViaCEP API, returning the complete formatted address (street, neighborhood, city, state). Project that marked the beginning of the journey with REST APIs and asynchronous data handling.',
+        details: ['Vanilla JavaScript with asynchronous Fetch API', 'ViaCEP API consumption (public REST)', 'HTTP error handling (404, 500, timeout)', 'JSON parsing and validation', 'Regex for ZIP code format validation', 'LocalStorage for query history']
+      },
       techStack: ['JavaScript', 'REST API', 'JSON', 'Fetch API', 'HTML5', 'CSS3'],
       category: 'web',
-      backend: ['JavaScript vanilla com Fetch API assíncrono', 'Consumo da API ViaCEP (REST pública)', 'Tratamento de erros HTTP (404, 500, timeout)', 'Parsing e validação de JSON', 'Regex para validação de formato de CEP', 'LocalStorage para histórico de consultas'],
       links: {
         github: 'https://github.com/srjohn/busca-cep',
         docs: 'https://github.com/srjohn/busca-cep/blob/main/README.md'
@@ -395,10 +511,13 @@ const projectModal = (() => {
     const data = projectsData[projectKey];
     if (!data) return;
 
+    const lang = i18n.current;
+    const loc = data[lang] || data.pt;
+
     // Preenche conteúdo básico
     modalType.textContent = data.type;
-    modalTitle.textContent = data.title;
-    modalDesc.textContent = data.description;
+    modalTitle.textContent = loc.title;
+    modalDesc.textContent = loc.description;
 
     // Tech Stack badges
     modalTags.innerHTML = data.techStack
@@ -406,25 +525,26 @@ const projectModal = (() => {
       .join('');
 
     // Seção dinâmica: Componentes (robótica) ou Backend (web)
-    if (data.category === 'robotics' && data.components) {
+    const dict = translations[lang];
+    if (data.category === 'robotics' && loc.details) {
       modalDetailsSection.style.display = 'block';
-      modalDetailsTitle.textContent = 'Componentes';
-      modalDetailsList.innerHTML = data.components
+      modalDetailsTitle.textContent = dict['modal.components'] || 'Componentes';
+      modalDetailsList.innerHTML = loc.details
         .map(c => `<li>${c}</li>`)
         .join('');
-    } else if (data.category === 'web' && data.backend) {
+    } else if (data.category === 'web' && loc.details) {
       modalDetailsSection.style.display = 'block';
-      modalDetailsTitle.textContent = 'Backend';
-      modalDetailsList.innerHTML = data.backend
+      modalDetailsTitle.textContent = dict['modal.backend'] || 'Backend';
+      modalDetailsList.innerHTML = loc.details
         .map(b => `<li>${b}</li>`)
         .join('');
     } else {
       modalDetailsSection.style.display = 'none';
     }
 
-    // Links
-    modalGitHub.href = data.links?.github || '#';
-    modalDocs.href   = data.links?.docs   || '#';
+    // Links (só atualiza se os elementos existirem)
+    if (modalGitHub) modalGitHub.href = data.links?.github || '#';
+    if (modalDocs)   modalDocs.href   = data.links?.docs   || '#';
 
     // Abre modal
     overlay.classList.add('open');
